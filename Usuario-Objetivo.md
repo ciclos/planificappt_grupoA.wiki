@@ -1,11 +1,13 @@
 ## ESTUDIANTE
 ### Descripción del usuario objetivo
-Alumno de FP que quiere organizar las difetentes tareas de los módulos.
+Alumno de FP que quiere organizar las diferentes tareas de los módulos.
 
 ### Motivación
 La falta de tiempo para realizar la alta carga de tareas que tiene el alumno.
 
 ### Escenario de uso
+#### Registro de tarea
+Estando en el módulo de Desarrollo de Interfaces Web, la profesora manda una tarea para realizar en casa usando un framework diferente del que se ha visto en clase. Esto implica una pequeña investigación por parte del alumno, el cual se apunta dos tareas en nuestra aplicación, una es aprender a usar el framework y la otra hacer la actividad. Como nunca lo ha hecho, le pide al sistema que le estime cuánto tiempo va a tardar en cada tarea. El sistema le dice que va a tardar 4 horas en investigar y 2 en hacer la tarea. Así que María decide dividir la investigación en dos tareas de dos horas y colocarlas en el calendario.
 
 ## PROFESORES
 ### Descripción del usuario objetivo
