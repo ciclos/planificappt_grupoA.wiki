@@ -26,7 +26,7 @@ Google Calendar es probablemente la herramienta por referencia gracias a que est
 * Falta de estimación: en Google Calendar el usuario debe decidir cuánto va a durar un bloque de tiempo sin ningún tipo de orientación. Para nuestros usuarios objetivos, esto suele derivar en estimaciones muy poco realistas, por lo que PlanificAppt sugerirá un tiempo estimado de realización basado en datos recopilados previamente, permitiendo ajustar la duración de cada bloque en el calendario con precisión.
 
 
-# Structured (unorderly GmbH)
+# Structured
 Structured es una aplicación de planificación diaria centrada en la representación visual del tiempo mediante una línea temporal. Une en un solo lugar los eventos del calendario y las listas de tareas pendientes, permitiendo al usuario asignar una hora y duración exactas a cada tarea.
 
 ## Puntos fuertes e inspiración
