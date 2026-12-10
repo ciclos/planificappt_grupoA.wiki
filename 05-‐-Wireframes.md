@@ -11,3 +11,4 @@
 ![Registro de nueva tarea](https://github.com/user-attachments/assets/ab8a9219-cc7d-48c1-945d-d6bd789f252a)
 
 # 4. Estimación de tiempo
+![Estimación de tiempo](https://github.com/user-attachments/assets/51c99793-a928-496a-8746-58bad7bf8946)
