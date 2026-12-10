@@ -4,7 +4,7 @@
 
 # 2. Calendario
 
-
+![Visualización del Calendario](https://github.com/user-attachments/assets/41f54742-1dff-4dd4-aed5-c7adc280b55d)
 
 # 3. Registrar nueva tarea
 
